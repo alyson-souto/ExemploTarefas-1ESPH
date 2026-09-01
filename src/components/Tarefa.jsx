@@ -1,6 +1,6 @@
 // Efeito colateral acontecer
 import { useState, useEffect } from 'react'
-import COntador from './Contador'
+import Contador from './Contador'
 import '../css/estilo.css'
 
 const Tarefa = () => {
